@@ -1,0 +1,59 @@
+.payment-success-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.success-card {
+  background: white;
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  max-width: 500px;
+}
+
+.success-icon {
+  font-size: 60px;
+  color: #27ae60;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.success-card h1 {
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+.success-card p {
+  color: #7f8c8d;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.actions .btn {
+  flex: 1;
+}
+
+@media (max-width: 600px) {
+  .success-card {
+    padding: 25px;
+  }
+
+  .success-icon {
+    font-size: 50px;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+}
